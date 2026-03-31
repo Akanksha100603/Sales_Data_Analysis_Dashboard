@@ -1,0 +1,131 @@
+Order_ID,Order_Date,Customer_Name,Region,City,Category,Product,Quantity,Sales,Profit,Discount,Payment_Mode
+101,13-10-2023,Anjali Das,East,Kolkata,Office Supplies,Pen Pack,6,13626,1771,0.03,Card
+102,05-03-2023,Pooja Kapoor,East,Bangalore,Technology,Laptop,4,5591,839,0.08,Cash
+103,04-06-2023,Anjali Das,South,Delhi,Office Supplies,Printer Paper,8,49616,4465,0.01,UPI
+104,01-08-2023,Arjun Patel,West,Kolkata,Office Supplies,Envelope,2,23683,3789,0.08,UPI
+105,05-04-2023,Vikram Rao,South,Delhi,Technology,Monitor,8,9677,2226,0.09,Cash
+106,26-08-2023,Saurabh Mishra,West,Chandigarh,Furniture,Desk,8,38402,6144,0.06,Card
+107,25-01-2023,Arjun Patel,East,Pune,Office Supplies,Printer Paper,10,18417,2763,0,Card
+108,26-02-2023,Meera Iyer,East,Hyderabad,Technology,Keyboard,10,46998,2350,0.08,Cash
+109,28-12-2023,Rohit Kumar,South,Pune,Office Supplies,Envelope,5,27716,2772,0.04,Cash
+110,20-03-2023,Nikita Jain,East,Chandigarh,Office Supplies,Pen Pack,6,42223,10134,0.04,UPI
+111,09-06-2023,Sneha Gupta,South,Kolkata,Technology,Tablet,7,6090,426,0.03,Cash
+112,26-07-2023,Rahul Verma,South,Chennai,Furniture,Table,10,29634,2963,0.1,UPI
+113,02-03-2023,Simran Kaur,East,Bangalore,Technology,Mobile,2,4570,594,0.05,UPI
+114,01-10-2023,Pooja Kapoor,East,Ahmedabad,Technology,Tablet,1,8792,791,0.02,Cash
+115,05-12-2023,Manish Yadav,East,Bangalore,Office Supplies,Envelope,10,45706,2285,0.08,Cash
+116,16-04-2023,Ravi Nair,East,Jaipur,Office Supplies,Printer Paper,4,18307,3844,0.06,Cash
+117,27-02-2023,Anjali Das,East,Chandigarh,Furniture,Chair,2,19765,2372,0.08,UPI
+118,04-12-2023,Neha Singh,South,Chennai,Technology,Tablet,6,22658,1813,0.04,Card
+119,09-09-2023,Neha Singh,North,Mumbai,Furniture,Sofa,1,39019,4682,0.03,UPI
+120,15-01-2023,Karan Malhotra,North,Chandigarh,Technology,Laptop,2,45719,9144,0,Cash
+121,12-11-2023,Rahul Verma,West,Chennai,Furniture,Desk,5,41070,4518,0.03,Cash
+122,01-03-2023,Simran Kaur,South,Hyderabad,Office Supplies,Envelope,7,17655,4237,0.05,Cash
+123,09-05-2023,Pooja Kapoor,North,Pune,Technology,Monitor,3,24065,4332,0.07,Card
+124,03-08-2023,Priya Mehta,North,Pune,Furniture,Table,7,42873,10290,0.09,Cash
+125,13-09-2023,Nikita Jain,North,Ahmedabad,Technology,Mobile,7,15266,3053,0.04,UPI
+126,04-06-2023,Meera Iyer,East,Mumbai,Technology,Keyboard,3,48772,2926,0.07,Cash
+127,13-07-2023,Simran Kaur,South,Hyderabad,Furniture,Sofa,1,48176,5781,0.02,Card
+128,06-12-2023,Manish Yadav,North,Mumbai,Technology,Laptop,6,47087,4238,0.05,Card
+129,21-12-2023,Varun Khanna,North,Kolkata,Furniture,Table,4,13361,2939,0.03,Card
+130,21-12-2023,Amit Sharma,West,Ahmedabad,Office Supplies,Stapler,3,26889,3227,0.04,Cash
+131,09-11-2023,Amit Sharma,East,Bangalore,Office Supplies,Pen Pack,5,14487,3477,0.08,Cash
+132,23-11-2023,Sneha Gupta,West,Bangalore,Technology,Laptop,10,47905,4791,0.01,Card
+133,08-05-2023,Kavya Reddy,South,Delhi,Technology,Keyboard,10,49205,10333,0.1,Cash
+134,21-08-2023,Priya Mehta,East,Chennai,Technology,Monitor,9,40435,8896,0.01,UPI
+135,27-03-2023,Priya Mehta,West,Chennai,Technology,Tablet,4,3999,1000,0.1,Card
+136,19-04-2023,Priya Mehta,East,Chandigarh,Office Supplies,Stapler,6,48164,11078,0.1,UPI
+137,06-02-2023,Nikita Jain,North,Pune,Office Supplies,Notebook,6,40144,2810,0.03,UPI
+138,03-01-2023,Varun Khanna,East,Chandigarh,Office Supplies,Printer Paper,1,7407,444,0.01,Cash
+139,21-04-2023,Manish Yadav,North,Delhi,Office Supplies,Envelope,7,37419,3742,0.03,Card
+140,11-12-2023,Karan Malhotra,South,Hyderabad,Office Supplies,Pen Pack,2,3472,312,0.09,Card
+141,19-09-2023,Rohit Kumar,West,Chennai,Furniture,Bookshelf,2,25228,5802,0.05,UPI
+142,28-12-2023,Amit Sharma,North,Hyderabad,Furniture,Bookshelf,4,15540,1554,0,Card
+143,01-04-2023,Arjun Patel,South,Chandigarh,Furniture,Chair,6,26264,3414,0.1,Cash
+144,01-08-2023,Pooja Kapoor,East,Delhi,Technology,Tablet,1,5583,502,0.1,Card
+145,26-08-2023,Manish Yadav,South,Bangalore,Technology,Monitor,7,29119,5533,0.04,Card
+146,17-03-2023,Rahul Verma,East,Bangalore,Furniture,Sofa,4,28695,5165,0.07,Card
+147,07-01-2023,Kavya Reddy,West,Chandigarh,Office Supplies,Printer Paper,1,41814,7108,0,Card
+148,07-06-2023,Simran Kaur,West,Hyderabad,Furniture,Desk,7,10981,988,0.08,Card
+149,19-07-2023,Amit Sharma,South,Ahmedabad,Technology,Tablet,6,46024,2761,0.09,Card
+150,05-11-2023,Nikita Jain,North,Mumbai,Furniture,Bookshelf,6,9340,1588,0.01,Card
+151,03-10-2023,Neha Singh,West,Delhi,Furniture,Bookshelf,2,6861,961,0.07,UPI
+152,13-05-2023,Priya Mehta,North,Chandigarh,Furniture,Desk,10,30405,1824,0.06,Card
+153,20-07-2023,Anjali Das,East,Delhi,Office Supplies,Pen Pack,2,22233,1334,0,Card
+154,24-10-2023,Varun Khanna,South,Ahmedabad,Furniture,Sofa,2,48567,4371,0.02,UPI
+155,07-03-2023,Rahul Verma,West,Chandigarh,Technology,Monitor,1,10012,801,0.08,Card
+156,13-08-2023,Kavya Reddy,North,Kolkata,Technology,Keyboard,1,21693,3471,0.02,Card
+157,15-03-2023,Sneha Gupta,South,Hyderabad,Furniture,Table,6,27348,3555,0.02,Card
+158,26-11-2023,Aditya Joshi,West,Delhi,Technology,Monitor,4,15684,2353,0.02,UPI
+159,17-01-2023,Pooja Kapoor,South,Ahmedabad,Technology,Mobile,2,41072,4929,0.04,UPI
+160,21-12-2023,Varun Khanna,West,Pune,Office Supplies,Stapler,9,25972,1299,0.04,Card
+161,05-12-2023,Varun Khanna,East,Delhi,Furniture,Bookshelf,4,34235,6162,0.03,Card
+162,19-07-2023,Priya Mehta,West,Chennai,Office Supplies,Pen Pack,5,5739,746,0,Card
+163,16-02-2023,Nikita Jain,West,Kolkata,Office Supplies,Notebook,5,10091,908,0.06,Cash
+164,07-05-2023,Manish Yadav,West,Chandigarh,Technology,Monitor,8,3498,245,0.03,Cash
+165,16-04-2023,Neha Singh,South,Ahmedabad,Office Supplies,Envelope,1,37024,7405,0.09,Cash
+166,10-12-2023,Saurabh Mishra,South,Bangalore,Office Supplies,Pen Pack,5,28911,2024,0.06,Card
+167,22-08-2023,Aditya Joshi,East,Chandigarh,Furniture,Table,10,36834,4052,0.01,UPI
+168,27-12-2023,Saurabh Mishra,West,Kolkata,Office Supplies,Printer Paper,9,42552,7234,0.01,UPI
+169,17-07-2023,Varun Khanna,East,Delhi,Office Supplies,Printer Paper,7,21401,3210,0.03,UPI
+170,21-04-2023,Arjun Patel,North,Mumbai,Office Supplies,Stapler,8,41465,4976,0.01,Cash
+171,19-12-2023,Pooja Kapoor,South,Chennai,Furniture,Desk,7,5195,779,0.05,Card
+172,21-12-2023,Nikita Jain,West,Bangalore,Technology,Mobile,6,46439,4644,0.05,Cash
+173,08-01-2023,Aditya Joshi,South,Hyderabad,Office Supplies,Notebook,3,32915,5596,0,Cash
+174,04-03-2023,Pooja Kapoor,South,Mumbai,Office Supplies,Printer Paper,10,5604,785,0,Card
+175,25-05-2023,Meera Iyer,South,Ahmedabad,Technology,Laptop,6,46836,9836,0.1,Card
+176,17-02-2023,Varun Khanna,West,Bangalore,Office Supplies,Pen Pack,4,39035,1952,0.09,Card
+177,18-06-2023,Rohit Kumar,West,Chennai,Furniture,Chair,8,45693,4569,0.07,Card
+178,28-08-2023,Arjun Patel,North,Chennai,Office Supplies,Notebook,6,28143,4784,0.06,UPI
+179,08-12-2023,Saurabh Mishra,East,Chennai,Technology,Monitor,3,19472,4089,0.05,UPI
+180,25-05-2023,Sneha Gupta,South,Bangalore,Office Supplies,Pen Pack,3,25530,5872,0.05,UPI
+181,16-12-2023,Varun Khanna,North,Delhi,Technology,Keyboard,10,41254,7013,0,UPI
+182,14-04-2023,Varun Khanna,East,Kolkata,Office Supplies,Pen Pack,5,26724,5345,0.08,Cash
+183,01-09-2023,Meera Iyer,North,Delhi,Technology,Monitor,6,43842,10522,0.1,Card
+184,12-10-2023,Nikita Jain,East,Mumbai,Furniture,Bookshelf,9,39522,9485,0.02,UPI
+185,27-06-2023,Aditya Joshi,South,Bangalore,Technology,Mobile,3,37095,3339,0,Cash
+186,12-02-2023,Rohit Kumar,North,Delhi,Furniture,Sofa,8,5841,1168,0.07,Cash
+187,28-06-2023,Arjun Patel,East,Hyderabad,Technology,Keyboard,3,2114,233,0.08,Cash
+188,07-11-2023,Saurabh Mishra,North,Delhi,Furniture,Sofa,3,38661,5026,0.1,Cash
+189,01-03-2023,Nikita Jain,North,Mumbai,Office Supplies,Pen Pack,3,35334,8480,0.08,Card
+190,08-08-2023,Vikram Rao,East,Chandigarh,Furniture,Bookshelf,2,710,178,0.06,Cash
+191,07-06-2023,Arjun Patel,East,Mumbai,Office Supplies,Printer Paper,9,14051,1827,0.1,Cash
+192,25-07-2023,Vikram Rao,East,Bangalore,Technology,Mobile,7,3536,318,0.07,Cash
+193,28-06-2023,Manish Yadav,East,Ahmedabad,Office Supplies,Envelope,2,30822,6781,0.03,UPI
+194,07-02-2023,Rohit Kumar,North,Ahmedabad,Furniture,Desk,7,15387,2308,0,UPI
+195,02-12-2023,Ravi Nair,East,Kolkata,Office Supplies,Printer Paper,4,27728,3605,0.08,Card
+196,20-03-2023,Karan Malhotra,North,Pune,Office Supplies,Stapler,10,29615,1481,0.07,Cash
+197,28-09-2023,Vikram Rao,East,Bangalore,Office Supplies,Envelope,3,30823,3699,0.08,UPI
+198,19-09-2023,Meera Iyer,West,Chandigarh,Office Supplies,Stapler,1,2529,405,0,UPI
+199,16-09-2023,Neha Singh,South,Mumbai,Furniture,Desk,9,24780,1982,0.02,Cash
+200,19-07-2023,Aditya Joshi,East,Delhi,Office Supplies,Stapler,4,21744,4784,0.06,Card
+201,26-09-2023,Kavya Reddy,North,Pune,Furniture,Sofa,4,31660,4432,0.03,Card
+202,03-11-2023,Kavya Reddy,North,Delhi,Furniture,Chair,6,17989,2159,0.09,Cash
+203,17-06-2023,Rahul Verma,North,Ahmedabad,Furniture,Desk,8,10514,1262,0.02,Cash
+204,23-08-2023,Vikram Rao,North,Kolkata,Office Supplies,Pen Pack,1,23202,1392,0.05,UPI
+205,02-10-2023,Manish Yadav,West,Pune,Office Supplies,Printer Paper,2,31485,7871,0.07,Card
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
